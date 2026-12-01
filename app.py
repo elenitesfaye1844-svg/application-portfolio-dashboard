@@ -111,7 +111,7 @@ def bar_chart(counts, label):
 
 def score_column(label="Completeness"):
     return st.column_config.ProgressColumn(
-        label, min_value=0, max_value=100, format="%d%%")
+        label, min_value=0, max_value=100, format="%d%%", color="blue")
 
 
 def show_charts(apps):
@@ -147,14 +147,14 @@ def show_gaps(apps, gaps):
         return
     st.caption("High: a live app with no owner, no data classification, or no "
                "support. Medium: other gaps. Low: only the review is overdue.")
-    config = {c: c.replace("_", " ").capitalize() for c in shown.columns}
-    config["completeness_score"] = score_column()
-    config["follow_up_reasons"] = st.column_config.TextColumn(
-        "Follow-up reasons", width="large")
     columns = ["name", "priority", "follow_up_reasons", "owner",
                "lifecycle_status", "completeness_score", "issue_count"]
-    st.dataframe(shown[columns], hide_index=True, width="stretch",
-                 column_config=config)
+    labels = {c: c.replace("_", " ").capitalize() for c in columns}
+    labels["completeness_score"] = "Completeness (%)"
+    labels["follow_up_reasons"] = "Follow-up reasons"
+    # st.table wraps long text, so every follow-up reason can be read in full.
+    with st.container(height=600):
+        st.table(shown[columns].rename(columns=labels), hide_index=True)
     st.download_button("Download follow-up list (CSV)",
                        shown[columns].to_csv(index=False), "follow_up.csv",
                        "text/csv")
