@@ -1,0 +1,68 @@
+name,owner,purpose,technology,hosting,integrations,data_classification,support_status,lifecycle_status,last_review_date
+AccessGate,Marta Exampleton,Identity and access management,Java,On-Premises,None,internal,Supported,Production,05/02/2025
+MaintainIt,,Facilities maintenance tickets,PHP,On-Premises,None,Internal,Un-supported,production,19 Jan 2026
+RiskRegister,Marta Exampleton,Organisational risk log,SharePoint,hybrid,None,Confidential,Supported,Production,14/02/2024
+VendorVault,Daniel Sample,Supplier records,.NET,On-Prem,DeployLine | PartnerDirectory,confidential,Supported,planned,11 Dec 2025
+ProjectCompass,Kofi Trialman,Project planning and tracking,.NET,Cloud,DeployLine; StoresStock; AuditTrail,Internal Use,Limited Support,Production,02/10/2024
+HelpPoint  ,Daniel Sample,IT service desk,SaaS Product,Saas,"FeedbackBox, ProjectCompass, MeetMinutes",Public,Supported,Production,2023-07-27
+LegacyTimesheet,Omar Dummett,Old timesheet system,Visual Basic,Hybrid,MediaBin; MailRoute,Internal,Limited Support,Production,"October 30, 2023"
+IntraWeb,Daniel Sample,Staff intranet,SharePoint,hybrid,None,internal,supported,Production,"October 31, 2026"
+LicenceCount,Omar Dummett,Software licence tracking,SharePoint,cloud,DataLake Sandbox,Confidential,,Production,26-Jul-25
+TaskBoard,Daniel Sample,Team task management,SaaS Product,SaaS,InvoiceScan; StatsPortal,PUBLIC,unsupported,Production,05/11/2025
+PerformPlus,Lina Mockford,Performance appraisals,dotnet,SaaS,,Confidential,Not Supported,in development,08/06/2026
+StaffHub,Samuel Demoson,Employee self-service portal,Java,On-Premises,None,Confidential,Supported,In Planning,15-Dec-24
+LogLens,Grace Fakely,Central log search,Java,,None,Internal,Unsupported,Production,23-Aug-26
+ReportBuilder,Kofi Trialman,Management reporting,power bi,SaaS,TaskBoard; FeedbackBox; PasswordSafe,,Supported,Phasing Out,2023-07-30
+  ClaimDesk ,Marta Exampleton,Expense claims,Java,On-Premises,LedgerLite,Confidential,Unsupported,Production,"January 29, 2026"
+MEETMINUTES,Samuel Demoson,Meeting minutes library,Sharepoint,SaaS,LeaveTrack; IndicatorTracker; MailRoute,Confidential,unsupported,Live,2025-05-17
+MapViewer,,Geographic data maps,NodeJS,Software as a Service,FleetBook; StoresStock,,Unknown,PRODUCTION,2022-11-15
+FeedbackBox,unknown,Surveys and feedback forms,power platform,Cloud,None,Confidential,Limited Support,Sunsetting,"October 21, 2024"
+AuditTrail,unknown,Audit recommendations follow-up,JAVA,SaaS,"PressRoom, FeedbackBox",INTERNAL,Unsupported,Production,12/11/2023
+VisitorLog,,Visitor registration,Power Platform,on premise,,,Unsupported,Production,2024-01-06
+GrantMonitor,Marta Exampleton,Grant tracking and reporting,Python,SaaS,None,Strictly Confidential,Supported,Production,2023-09-12
+NetPulse,Yonas Specimen,Network monitoring,Python,On-Premises,DocArchive | MediaBin,internal,Supported ,Production,"November 20, 2026"
+TravelPlanner,Grace Fakely,Official travel requests,Java,On-Premises,AssetRegister,Internal,Limited Support,Sunsetting,2024-05-28
+ProcureFlow,Hana Placeholder,Purchase requisitions,java,SaaS,MediaBin; LogLens,Confidental,limited support,Production,"June 09, 2026"
+NewsDigest,Lina Mockford,Internal newsletter,saas product,Hybrid,StatsPortal | TranslateQueue,Internal,Supported,in development,05-Oct-26
+ContractKeeper,Amara Testwell,Contract register,SharePoint,cloud,None,Internal Use,Supported ,Production,"December 19, 2023"
+OpenData Hub,Marta Exampleton,Open dataset catalogue,Python,ON PREMISES,"SurveyCollect, MapViewer",,Limited Support,Production,27 Apr 2025
+RoomReserve,Yonas Specimen,Meeting room booking,SaaS Product,On-Premises,LedgerLite; HelpPoint,INTERNAL,Supported,Production,2024-10-13
+PolicyShelf,N/A,Internal policy library,SharePoint,On-Premises,DeployLine,confidential,unsupported,Retired,"November 06, 2024"
+  IndicatorTracker ,Kofi Trialman,Programme indicator monitoring,R,onprem,"PerformPlus, LibraryCatalog, PayCalc Demo",CONFIDENTIAL,Limited Support,Producton,"March 22, 2025"
+TalentGate,Yonas Specimen,Online recruitment,SaaS Product,Cloud,"VisitorLog, CodeDepot, EventSignup",Confidential,Supported,Live,"April 29, 2024"
+PasswordSafe,Hana Placeholder,Shared credential vault,SaaS Product,On-Premises,None,,Supported,Planned,"March 10, 2024"
+LibraryCatalog,Hana Placeholder,Library catalogue,PHP,Cloud,OnboardMe | NetPulse | HelpPoint,Strictly-Confidential,Supported,Prod,2025-12-28
+MailRoute,Grace Fakely,Correspondence registry,.NET,On-Premises,None,Public,Supported ,Production,"November 19, 2023"
+PayCalc Demo,Lina Mockford,Payroll calculation,Oracle,SaaS,MeetMinutes; LedgerLite; AccessGate,Confidential,limited support,Production,05/07/2026
+LedgerLite,Yonas Specimen,General ledger accounting,Oracle,Cloud ,None,Confidential,supported,In Development,2026-10-09
+BudgetBoard,Marta Exampleton,Budget planning,.Net,SaaS,CodeDepot,Public,Limited Support,Production,21/11/2024
+BackupView,Lina Mockford,Backup job monitoring,Python,On-Premises,AccessGate; PolicyShelf,Confidental,Supported ,Production,12/02/2025
+BadgePrint,Lina Mockford,ID badge production,.Net,On-Premises,"PayCalc Demo, StaffHub",Confidential,,production,23 Feb 2024
+reportbuilder,Kofi Trialman,Management reporting,power bi,SaaS,TaskBoard; FeedbackBox; PasswordSafe,,Supported,Phasing Out,2023-07-30
+  LearnSpace ,Amara Testwell,Staff training courses,php,SaaS,ProjectCompass; MapViewer,Public,Supported,Production,"September 12, 2024"
+EventSignup,Yonas Specimen,Conference registration,Node.js,Saas,NetPulse | IndicatorTracker,Internal,Supported,Retired,08/04/2025
+SurveyCollect,Daniel Sample,Field survey data collection,Python,Cloud,TranslateQueue,,Supported,Production,04-Mar-26
+DataLake Sandbox,Daniel Sample,Analytics data store,python,SaaS,IntraWeb | VisitorLog,Confidential,Limited Support,Production,16/12/2025
+StoresStock,Lina Mockford,Warehouse stock control,Java,Cloud,,Strictly-Confidential,supported,Production,"August 25, 2023"
+MeetMinutes,Samuel Demoson,Meeting minutes library,Sharepoint,SaaS,LeaveTrack; IndicatorTracker; MailRoute,Confidential,unsupported,Live,2025-05-17
+PressRoom,Kofi Trialman,Press release publishing,Word Press,Software as a Service,SurveyCollect,confidential,Suported,Phasing Out,11 Aug 2026
+PerformPlus,,Performance appraisals,dotnet,SaaS,,,Not Supported,in development,2022-11-15
+CodeDepot,Lina Mockford,Source code repository,SaaS Product,SaaS,"PartnerDirectory, VendorVault, IndicatorTracker",Internal,Supported ,PLANNED,
+InvoiceScan,Marta Exampleton,Invoice capture,SaaS product,SaaS,"RoomReserve, ReportBuilder, CodeDepot",,Supported,Producton,"October 14, 2025"
+PartnerDirectory,Kofi Trialman,Partner contact directory,node js,SaaS,,Internal,Supported,production,pending
+OnboardMe,N/A,New staff onboarding checklist,Power Platform,Cloud,"PressRoom, LearnSpace, AccessGate",CONFIDENTIAL,Supported,Production,03 Oct 2026
+ProjectCompass,Kofi Trialman,Project planning and tracking,.NET,Cloud,DeployLine; StoresStock; AuditTrail,Internal Use,Limited Support,Production,02/10/2024
+PublicSite Demo,Omar Dummett,Public website,WordPress,Cloud-hosted,PerformPlus,Confidential,limited support,Producton,10 Sep 2025
+ForecastBench,Marta Exampleton,Economic forecasting models,R,SaaS,PasswordSafe,Internal,SUPPORTED,Retired,
+PatchWatch,TBD,Software patch reporting,Python,Cloud,FleetBook,Confidential,Limited,Planned,10 Nov 2025
+TranslateQueue,Daniel Sample,Translation request queue,Python,saas,LearnSpace,Confidential,Supported,PRODUCTION,2024-10-10
+FleetBook,Samuel Demoson,Vehicle booking,PHP,ON PREMISES,RoomReserve | GrantMonitor,Internal,Un-supported,Retired,
+AccessGate,Marta Exampleton,Identity and access management,Java,On-Premises,None,internal,Supported,Production,05/02/2025
+StatsPortal,Lina Mockford,Statistical data publishing,Python,Cloud,,,Supported ,Retired,"May 05, 2024"
+MediaBin,Omar Dummett,Photo and video library,SaaS product,cloud,OnboardMe | AuditTrail | StaffHub,Internal,Supported ,Planned,2025-01-03
+HelpPoint,Daniel Sample,IT service desk,SaaS Product,Saas,"FeedbackBox, ProjectCompass, MeetMinutes",Public,Supported,Production,2023-07-27
+deployline,Hana Placeholder,Release pipeline dashboard,Node.js,SaaS,LegacyTimesheet,Strictly Confidential,Unsupported,Production,21-Dec-25
+AssetRegister,,Fixed asset tracking,.NET,on premise,TalentGate,Internal,Supported,In Planning,12-Nov-23
+DocArchive,Grace Fakely,Document records archive,SharePoint,,"InvoiceScan, RoomReserve, NetPulse",Internal Use,Unsupported,Production,30-Jul-23
+LeaveTrack,Hana Placeholder,Leave requests and approvals,php,SAAS,"AssetRegister, DeployLine, LibraryCatalog",Internal,Supported,PRODUCTION,2023-06-14
+MapViewer,Marta Exampleton,Geographic data maps,NodeJS,Software as a Service,FleetBook; StoresStock,Internal Use,Unknown,PRODUCTION,05-Sep-25
