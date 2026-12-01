@@ -38,7 +38,7 @@ With this dataset, 60 applications remain after cleaning and 49 need follow-up:
 You need Python 3.12.
 
 ```bash
-git clone https://github.com/<your-username>/application-portfolio-dashboard.git
+git clone https://github.com/elenitesfaye1844-svg/application-portfolio-dashboard.git
 cd application-portfolio-dashboard
 ```
 
