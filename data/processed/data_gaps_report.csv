@@ -1,0 +1,50 @@
+name,owner,lifecycle_status,completeness_score,priority,issue_count,follow_up_reasons
+VisitorLog,,Production,70,High,5,Missing owner; Missing integrations; Missing data classification; Review overdue (last reviewed 2024-01-06); In production but unsupported
+AuditTrail,,Production,90,High,3,Missing owner; Review overdue (last reviewed 2023-11-12); In production but unsupported
+DocArchive,Grace Fakely,Production,90,High,3,Missing hosting; Review overdue (last reviewed 2023-07-30); In production but unsupported
+FeedbackBox,,Phasing Out,90,High,2,Missing owner; Review overdue (last reviewed 2024-10-21)
+InvoiceScan,Marta Exampleton,Production,90,High,2,Missing data classification; Review overdue (last reviewed 2025-10-14)
+LogLens,Grace Fakely,Production,90,High,2,Missing hosting; In production but unsupported
+MaintainIt,,Production,90,High,2,Missing owner; In production but unsupported
+OnboardMe,,Production,90,High,1,Missing owner
+OpenData Hub,Marta Exampleton,Production,90,High,2,Missing data classification; Review overdue (last reviewed 2025-04-27)
+ReportBuilder,Kofi Trialman,Phasing Out,90,High,2,Missing data classification; Review overdue (last reviewed 2023-07-30)
+SurveyCollect,Daniel Sample,Production,90,High,1,Missing data classification
+ClaimDesk,Marta Exampleton,Production,100,High,1,In production but unsupported
+DeployLine,Hana Placeholder,Production,100,High,1,In production but unsupported
+MeetMinutes,Samuel Demoson,Production,100,High,2,Review overdue (last reviewed 2025-05-17); In production but unsupported
+TaskBoard,Daniel Sample,Production,100,High,2,Review overdue (last reviewed 2025-11-05); In production but unsupported
+PartnerDirectory,Kofi Trialman,Production,80,Medium,2,Missing integrations; Missing last review date
+StatsPortal,Lina Mockford,Retired,80,Medium,2,Missing integrations; Missing data classification
+AssetRegister,,Planned,90,Medium,2,Missing owner; Review overdue (last reviewed 2023-11-12)
+BadgePrint,Lina Mockford,Production,90,Medium,2,Missing support status; Review overdue (last reviewed 2024-02-23)
+CodeDepot,Lina Mockford,Planned,90,Medium,1,Missing last review date
+FleetBook,Samuel Demoson,Retired,90,Medium,1,Missing last review date
+ForecastBench,Marta Exampleton,Retired,90,Medium,1,Missing last review date
+LicenceCount,Omar Dummett,Production,90,Medium,2,Missing support status; Review overdue (last reviewed 2025-07-26)
+MapViewer,Marta Exampleton,Production,90,Medium,2,Missing support status; Review overdue (last reviewed 2025-09-05)
+PasswordSafe,Hana Placeholder,Planned,90,Medium,2,Missing data classification; Review overdue (last reviewed 2024-03-10)
+PatchWatch,,Planned,90,Medium,2,Missing owner; Review overdue (last reviewed 2025-11-10)
+PerformPlus,Lina Mockford,In Development,90,Medium,1,Missing integrations
+PolicyShelf,,Retired,90,Medium,1,Missing owner
+StoresStock,Lina Mockford,Production,90,Medium,2,Missing integrations; Review overdue (last reviewed 2023-08-25)
+AccessGate,Marta Exampleton,Production,100,Low,1,Review overdue (last reviewed 2025-02-05)
+BackupView,Lina Mockford,Production,100,Low,1,Review overdue (last reviewed 2025-02-12)
+BudgetBoard,Marta Exampleton,Production,100,Low,1,Review overdue (last reviewed 2024-11-21)
+ContractKeeper,Amara Testwell,Production,100,Low,1,Review overdue (last reviewed 2023-12-19)
+GrantMonitor,Marta Exampleton,Production,100,Low,1,Review overdue (last reviewed 2023-09-12)
+HelpPoint,Daniel Sample,Production,100,Low,1,Review overdue (last reviewed 2023-07-27)
+IndicatorTracker,Kofi Trialman,Production,100,Low,1,Review overdue (last reviewed 2025-03-22)
+LearnSpace,Amara Testwell,Production,100,Low,1,Review overdue (last reviewed 2024-09-12)
+LeaveTrack,Hana Placeholder,Production,100,Low,1,Review overdue (last reviewed 2023-06-14)
+LegacyTimesheet,Omar Dummett,Production,100,Low,1,Review overdue (last reviewed 2023-10-30)
+MailRoute,Grace Fakely,Production,100,Low,1,Review overdue (last reviewed 2023-11-19)
+MediaBin,Omar Dummett,Planned,100,Low,1,Review overdue (last reviewed 2025-01-03)
+ProjectCompass,Kofi Trialman,Production,100,Low,1,Review overdue (last reviewed 2024-10-02)
+PublicSite Demo,Omar Dummett,Production,100,Low,1,Review overdue (last reviewed 2025-09-10)
+RiskRegister,Marta Exampleton,Production,100,Low,1,Review overdue (last reviewed 2024-02-14)
+RoomReserve,Yonas Specimen,Production,100,Low,1,Review overdue (last reviewed 2024-10-13)
+StaffHub,Samuel Demoson,Planned,100,Low,1,Review overdue (last reviewed 2024-12-15)
+TalentGate,Yonas Specimen,Production,100,Low,1,Review overdue (last reviewed 2024-04-29)
+TranslateQueue,Daniel Sample,Production,100,Low,1,Review overdue (last reviewed 2024-10-10)
+TravelPlanner,Grace Fakely,Phasing Out,100,Low,1,Review overdue (last reviewed 2024-05-28)
